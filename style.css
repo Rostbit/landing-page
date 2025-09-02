@@ -108,3 +108,23 @@ body {
     text-align: end;
     font-weight: 900;
 }
+.call-to-action {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #3882f6;
+    color: #f9faf8;
+    margin: 32px 48px;
+    border-radius: 8px;
+    padding: 16px 48px;
+}
+.call-to-action-title {
+    font-weight: 900;
+    font-size: 18px;
+}
+.call-to-action-body {
+    font-size: 14px;
+}
+.white-border {
+    border: 2px solid #f9faf8;
+}
