@@ -21,5 +21,40 @@ body {
     display: flex;
     list-style: none;
     gap: 16px;
+}
+.hero {
+    display: flex;
+    background-color: #1f2937;
+    justify-content: space-between;
+    align-items: center;
+    padding: 48px;
+    gap: 32px;
+}
+.title-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: start;
+    gap: 8px;
+}
+.title {
+    color: #f9faf8;
+    size: 48px;
+    font-weight: 900;
+}
+.title-description {
+    size: 18px;
+    color: #f9faf8;
+}
+.signup-btn {
+    background-color: #3882f6;
+    color: #f9faf8;
+    border-radius: 8px;
+    border: #3882f6;
+    padding: 8px 24px;
 
+}
+.title-img {
+    width: 50%;
+    height: auto;
 }
