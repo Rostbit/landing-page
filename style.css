@@ -58,3 +58,39 @@ body {
     width: 50%;
     height: auto;
 }
+
+.info {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+}
+.info-title {
+    size: 36px;
+    font-weight: 900;
+    color: #1f2937;
+}
+.info-list {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 32px;
+}
+.info-item {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+}
+.info-img {
+    width: 50%;
+    aspect-ratio: 1/1;
+    border: 2px solid #3882f6;
+    border-radius: 4px;
+}
+.info-description {
+    color: #4b4b64;
+    text-align: center;
+}
