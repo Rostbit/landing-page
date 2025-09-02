@@ -128,3 +128,10 @@ body {
 .white-border {
     border: 2px solid #f9faf8;
 }
+.footer {
+    background-color: #1f2937;
+    color: #f9faf8;
+    padding: 8px;
+    text-align: center;
+    font-size: 14px;
+}
